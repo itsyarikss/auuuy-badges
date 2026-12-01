@@ -1,25 +1,29 @@
 {
-  "developers": [
-    8044992349,
-    1668628235
-  ],
-  "officialChannels": [
-    5718617782,
-    5934612955,
-    5825154320
-  ],
-  "supporters": [],
-  "supporterChannels": [],
-  "customBadges": [
-    {
-      "id": 8044992349,
-      "badge": {
-        "text": "**@wwg76** — основатель **AuuuyGram**"
-      }
-    }
-  ],
-  "donateUsername": "@AuuuyGramOwner",
-  "donateAmountUsd": "5.00",
-  "donateAmountTon": "3.50",
-  "donateAmountRub": "400"
+    "developers":  [
+                       8044992349,
+                       1668628235
+                   ],
+    "officialChannels":  [
+                             5718617782,
+                             5934612955,
+                             5825154320
+                         ],
+    "supporters":  [
+
+                   ],
+    "supporterChannels":  [
+
+                          ],
+    "customBadges":  [
+                         {
+                             "id":  8044992349,
+                             "badge":  {
+                                           "text":  "**{name}** — основатель **AuuuyGram**"
+                                       }
+                         }
+                     ],
+    "donateUsername":  "@AuuuyGramOwner",
+    "donateAmountUsd":  "5.00",
+    "donateAmountTon":  "3.50",
+    "donateAmountRub":  "400"
 }
