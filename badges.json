@@ -29,5 +29,7 @@
   "donateUsername": "@AuuuyGramOwner",
   "donateAmountUsd": "5",
   "donateAmountTon": "4",
-  "donateAmountRub": "400"
+  "donateAmountRub": "400",
+  "latestVersion": "7.4.7",
+  "updateUrl": "https://t.me/AuuuyGramReleases"
 }
