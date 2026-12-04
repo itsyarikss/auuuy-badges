@@ -1,47 +1,41 @@
 {
-    "developers":  [
-                       8044992349,
-                       1668628235,
-                       8819437001
-                   ],
-    "officialChannels":  [
-                             5718617782,
-                             5934612955,
-                             5825154320,
-                             5491440720
-                         ],
-    "supporters":  [
-
-                   ],
-    "supporterChannels":  [
-
-                          ],
-    "customBadges":  [
-                         {
-                             "id":  8044992349,
-                             "badge":  {
-                                           "text":  "**{name}** — основатель **AuuuyGram**"
-                                       }
-                         },
-                         {
-                             "id":  1668628235,
-                             "badge":  {
-                                           "text":  "**{name}** — сооснователь **AuuuyGram**"
-                                       }
-                         }
-                     ],
-    "donateUsername":  "@AuuuyGramOwner",
-    "donateAmountUsd":  "5",
-    "donateAmountTon":  "4",
-    "donateAmountRub":  "400",
-    "latestVersion":  "7.4.7",
-    "updateUrl":  "https://t.me/AuuuyGramReleases",
-    "latestAndroidVersion":  "13.2.2",
-    "bannedUsers":  [
-
-                    ],
-    "whitelistEnabled":  false,
-    "whitelistUsers":  [
-                           8044992349
-                       ]
+  "developers": [
+    8044992349,
+    1668628235,
+    8819437001
+  ],
+  "officialChannels": [
+    5718617782,
+    5934612955,
+    5825154320,
+    5491440720
+  ],
+  "supporters": [],
+  "supporterChannels": [],
+  "customBadges": [
+    {
+      "id": 8044992349,
+      "badge": {
+        "text": "**{name}** — основатель **AuuuyGram**"
+      }
+    },
+    {
+      "id": 1668628235,
+      "badge": {
+        "text": "**{name}** — сооснователь **AuuuyGram**"
+      }
+    }
+  ],
+  "donateUsername": "@AuuuyGramOwner",
+  "donateAmountUsd": "5",
+  "donateAmountTon": "4",
+  "donateAmountRub": "400",
+  "latestVersion": "7.4.7",
+  "updateUrl": "https://t.me/AuuuyGramReleases",
+  "latestAndroidVersion": "13.2.2",
+  "bannedUsers": [],
+  "whitelistEnabled": true,
+  "whitelistUsers": [
+    8044992349
+  ]
 }
