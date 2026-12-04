@@ -36,5 +36,8 @@
     "donateAmountRub":  "400",
     "latestVersion":  "7.4.7",
     "updateUrl":  "https://t.me/AuuuyGramReleases",
-    "latestAndroidVersion":  "13.2.2"
+    "latestAndroidVersion":  "13.2.2",
+    "bannedUsers":  [
+
+                    ]
 }
