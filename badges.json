@@ -28,7 +28,7 @@
   "updateUrl": "https://t.me/AuuuyGramReleases",
   "latestAndroidVersion": "13.2.2",
   "bannedUsers": [],
-  "whitelistEnabled": true,
+  "whitelistEnabled": false,
   "whitelistUsers": [
     8044992349
   ]
