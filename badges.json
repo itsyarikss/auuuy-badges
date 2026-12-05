@@ -33,7 +33,7 @@
       "reason": "хуесос ебанный"
     }
   ],
-  "whitelistEnabled": false,
+  "whitelistEnabled": true,
   "whitelistUsers": [
     8044992349
   ]
