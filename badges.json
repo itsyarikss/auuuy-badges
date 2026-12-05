@@ -27,7 +27,12 @@
   "latestVersion": "7.4.7",
   "updateUrl": "https://t.me/AuuuyGramReleases",
   "latestAndroidVersion": "13.2.2",
-  "bannedUsers": [],
+  "bannedUsers": [
+    {
+      "id": 5896804779,
+      "reason": "хуесос ебанный"
+    }
+  ],
   "whitelistEnabled": false,
   "whitelistUsers": [
     8044992349
