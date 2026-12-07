@@ -18,6 +18,12 @@
       "badge": {
         "text": "**{name}** — основатель **AuuuyGram**"
       }
+    },
+    {
+      "id": 1668628235,
+      "badge": {
+        "text": "**{name}** — долбоёб из команды **AuuuyGram**"
+      }
     }
   ],
   "donateUsername": "@AuuuyGramOwner",
