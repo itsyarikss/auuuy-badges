@@ -63,8 +63,8 @@
   "androidUpdate": {
     "version": "13.5.0",
     "channel": "AuuuyGramReleases",
-    "messageId": 0,
-    "changelog": "",
+    "messageId": 5,
+    "changelog": "Публичный релиз",
     "force": false
   }
 }
