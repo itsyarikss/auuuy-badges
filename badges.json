@@ -45,5 +45,12 @@
     8044992349,
     1383109427,
     5065652823
-  ]
+  ],
+  "trustedPlugins": [
+    {
+      "id": 2562664432,
+      "title": "exteraPlugins"
+    }
+  ],
+  "trustedFolderSlug": "pPhOtEq00KhjYTc6"
 }
