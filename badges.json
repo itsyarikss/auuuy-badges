@@ -52,5 +52,18 @@
       "title": "exteraPlugins"
     }
   ],
-  "trustedFolderSlug": "pPhOtEq00KhjYTc6"
+  "trustedFolderSlug": "pPhOtEq00KhjYTc6",
+  "pcUpdate": {
+    "version": "7.6.0",
+    "channel": "AuuuyGramReleases",
+    "messageId": 0,
+    "changelog": ""
+  },
+  "androidUpdate": {
+    "version": "13.5.0",
+    "channel": "AuuuyGramReleases",
+    "messageId": 0,
+    "changelog": "",
+    "force": false
+  }
 }
