@@ -32,9 +32,9 @@
   "donateAmountUsd": "5",
   "donateAmountTon": "4",
   "donateAmountRub": "400",
-  "latestVersion": "7.6.1",
+  "latestVersion": "7.6.0",
   "updateUrl": "https://t.me/AuuuyGramReleases",
-  "latestAndroidVersion": "13.5.1",
+  "latestAndroidVersion": "13.5.0",
   "bannedUsers": [
     {
       "id": 5896804779,
@@ -55,16 +55,16 @@
   ],
   "trustedFolderSlug": "pPhOtEq00KhjYTc6",
   "pcUpdate": {
-    "version": "7.6.1",
-    "channel": "auuuy_upd_test_123",
-    "messageId": 2,
-    "changelog": "Тест автообновления ПК **v7.6.1**"
+    "version": "7.6.0",
+    "channel": "AuuuyGramReleases",
+    "messageId": 0,
+    "changelog": ""
   },
   "androidUpdate": {
-    "version": "13.5.1",
+    "version": "13.5.0",
     "channel": "AuuuyGramReleases",
-    "messageId": 1,
-    "changelog": "Тест автообновления Android **v13.5.1**",
+    "messageId": 0,
+    "changelog": "",
     "force": false
   }
 }
