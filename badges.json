@@ -57,8 +57,8 @@
   "pcUpdate": {
     "version": "7.6.0",
     "channel": "AuuuyGramReleases",
-    "messageId": 0,
-    "changelog": ""
+    "messageId": 4,
+    "changelog": "Публичный релиз"
   },
   "androidUpdate": {
     "version": "13.5.0",
